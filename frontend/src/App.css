@@ -1201,6 +1201,16 @@
   gap: 15px;
 }
 
+.form-grid-2>*,
+.booking-pass-grid>*,
+.report-grid>*,
+.module-form-grid-3>*,
+.days-checkbox-grid>*,
+.bill-preview-bar>*,
+.admin-quick-grid>* {
+  min-width: 0;
+}
+
 .field-group {
   display: flex;
   flex-direction: column;
@@ -1780,17 +1790,27 @@
 
 @media (max-width: 1024px) {
 
+  .hero-content-only h1 {
+    font-size: 38px;
+  }
+
   .split-panel,
   .estimator-box {
     grid-template-columns: 1fr;
+    gap: 20px;
   }
 
-  .cards-grid-3 {
+  .cards-grid-3,
+  .report-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .footer-grid {
     grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-grid > :first-child {
+    grid-column: 1 / -1;
   }
 }
 
@@ -1890,6 +1910,27 @@
   .slot-pill {
     flex: 1 1 calc(50% - 6px);
     text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-content-only h1 {
+    font-size: 27px;
+  }
+
+  .hero-doctor-strip {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .estimator-toggle {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .hero-badge-pill {
+    white-space: normal;
+    line-height: 1.3;
   }
 }
 
@@ -2543,8 +2584,29 @@
 
   .module-stats-row,
   .module-stats-row.cols-3,
-  .module-form-grid-3 {
+  .module-form-grid-3,
+  .days-checkbox-grid,
+  .bill-preview-bar {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .module-hero-card {
+    padding: 20px;
+  }
+
+  .module-hero-card h1 {
+    font-size: 24px;
+  }
+
+  .admin-topbar {
+    flex-wrap: wrap;
+    padding: 10px 16px;
+  }
+
+  .admin-content {
+    padding: 18px 16px 36px;
   }
 }
 
