@@ -1,0 +1,21 @@
+# Dependencies & Build Outputs
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+
+# Environment Variables (Keep secrets out of GitHub!)
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Local Data & Logs
+backend/src/db/hospital-data.json
+logs/
+*.log
+npm-debug.log*
+.DS_Store
